@@ -41,8 +41,8 @@ function randomInt(rng, min, max) {
   return Math.floor(rng() * (max - min + 1)) + min;
 }
 
-var canvasX = 400
-var canvasY = 400
+var canvasX = 800
+var canvasY = 800
 var rng = seededRNG(0);
 var nome = undefined;
 
@@ -130,7 +130,7 @@ function setup() {
   let b = createButton("Criar cartela")
   b.position(250, canvasY)
   b.mousePressed(criaCartela)
-  createCanvas(400, 400);
+  createCanvas(canvasX, canvasY);
   // Help blind or low-vision users understand your sketch
   describe("A 400 by 400 pixel gray canvas.");
 }
